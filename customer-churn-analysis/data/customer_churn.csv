@@ -1,0 +1,1201 @@
+customer_id,tenure_months,monthly_charges,contract_type,support_calls,late_payments,churn
+C00001,19,93.85,Month-to-month,0,0,0
+C00002,66,108.93,Month-to-month,3,0,1
+C00003,13,93.23,Month-to-month,1,1,1
+C00004,10,93.65,Two year,0,0,0
+C00005,42,100.41,One year,2,0,0
+C00006,42,75.64,One year,3,1,0
+C00007,41,41.3,Month-to-month,1,1,1
+C00008,11,28.45,Two year,4,0,0
+C00009,36,61.9,Month-to-month,1,0,0
+C00010,67,29.17,Month-to-month,2,1,0
+C00011,7,36.93,Month-to-month,3,0,1
+C00012,58,22.38,Two year,2,1,0
+C00013,10,50.02,Two year,1,0,0
+C00014,17,117.0,One year,2,0,0
+C00015,65,57.89,One year,4,1,1
+C00016,22,44.09,Month-to-month,2,2,0
+C00017,38,60.34,One year,1,0,0
+C00018,28,50.13,Month-to-month,3,3,0
+C00019,45,87.39,Month-to-month,4,3,1
+C00020,30,83.45,Two year,0,3,0
+C00021,32,22.73,Two year,1,1,0
+C00022,59,71.13,Month-to-month,3,0,1
+C00023,40,23.62,Month-to-month,2,0,0
+C00024,41,87.74,Month-to-month,0,1,0
+C00025,59,113.58,Month-to-month,3,3,0
+C00026,31,110.75,Month-to-month,2,1,1
+C00027,60,40.57,One year,3,1,0
+C00028,52,94.26,Month-to-month,3,1,0
+C00029,64,99.31,Month-to-month,0,0,0
+C00030,33,106.44,Month-to-month,1,1,0
+C00031,41,45.96,One year,5,1,0
+C00032,10,65.08,Month-to-month,0,1,1
+C00033,9,42.15,Month-to-month,2,2,1
+C00034,8,22.43,One year,3,0,0
+C00035,46,85.9,One year,2,1,0
+C00036,24,63.15,Month-to-month,3,1,0
+C00037,21,44.81,One year,4,1,0
+C00038,44,104.71,Month-to-month,2,1,0
+C00039,29,69.57,One year,1,0,0
+C00040,10,119.47,Month-to-month,2,1,1
+C00041,41,99.34,Two year,1,3,0
+C00042,40,106.92,Two year,7,2,0
+C00043,11,97.33,One year,1,0,0
+C00044,20,30.59,Two year,4,2,1
+C00045,18,26.5,Month-to-month,1,0,0
+C00046,51,111.51,One year,2,2,0
+C00047,18,33.82,Month-to-month,3,1,0
+C00048,3,59.12,Month-to-month,1,0,0
+C00049,20,80.99,Month-to-month,1,1,0
+C00050,34,41.19,One year,4,1,0
+C00051,56,42.53,One year,1,1,0
+C00052,4,66.62,Two year,1,2,0
+C00053,64,56.09,One year,2,2,1
+C00054,24,87.66,Two year,2,4,0
+C00055,25,27.51,Two year,2,0,0
+C00056,2,68.88,Two year,1,0,1
+C00057,20,37.43,Month-to-month,1,0,0
+C00058,34,80.67,Month-to-month,5,1,0
+C00059,46,31.62,One year,1,1,0
+C00060,56,39.76,Two year,1,0,0
+C00061,38,100.39,Month-to-month,2,1,0
+C00062,8,43.52,Month-to-month,3,2,0
+C00063,29,93.71,Month-to-month,2,2,0
+C00064,53,47.31,Month-to-month,1,1,0
+C00065,47,43.5,Two year,1,0,0
+C00066,43,49.92,Month-to-month,1,1,1
+C00067,37,108.09,Month-to-month,2,3,1
+C00068,37,59.72,One year,1,0,0
+C00069,72,44.38,Month-to-month,4,0,0
+C00070,44,73.66,Month-to-month,0,1,0
+C00071,43,58.56,One year,4,0,0
+C00072,25,99.02,Month-to-month,2,0,0
+C00073,36,119.04,Two year,0,0,0
+C00074,52,72.66,One year,2,1,1
+C00075,62,65.17,Two year,3,0,0
+C00076,57,54.3,Month-to-month,2,0,0
+C00077,48,117.33,One year,1,0,0
+C00078,57,68.33,One year,1,2,0
+C00079,3,37.8,One year,0,1,0
+C00080,20,116.92,Month-to-month,1,1,0
+C00081,18,116.09,Month-to-month,2,0,1
+C00082,48,63.57,Month-to-month,1,2,0
+C00083,55,54.82,Two year,1,1,0
+C00084,11,88.04,Two year,3,0,0
+C00085,14,102.89,Month-to-month,2,0,0
+C00086,36,69.85,One year,2,1,0
+C00087,70,53.08,One year,0,0,0
+C00088,1,50.14,One year,0,0,0
+C00089,64,52.66,Month-to-month,3,0,0
+C00090,14,31.8,Two year,2,0,0
+C00091,20,97.86,One year,1,1,1
+C00092,46,30.5,One year,1,1,0
+C00093,53,59.83,One year,0,1,0
+C00094,63,103.49,One year,3,0,0
+C00095,1,60.41,Month-to-month,8,2,1
+C00096,4,49.48,Two year,2,0,0
+C00097,35,114.83,Month-to-month,1,0,0
+C00098,41,32.65,Two year,2,0,0
+C00099,19,108.49,Two year,1,2,0
+C00100,46,26.21,One year,2,0,0
+C00101,20,61.35,One year,2,0,0
+C00102,68,83.17,Month-to-month,1,0,0
+C00103,13,57.0,Month-to-month,5,1,0
+C00104,48,73.46,One year,5,6,0
+C00105,39,40.4,Month-to-month,1,0,0
+C00106,8,76.9,Month-to-month,2,0,0
+C00107,44,33.46,Two year,1,1,0
+C00108,11,99.61,Month-to-month,2,0,0
+C00109,39,78.38,Month-to-month,0,2,1
+C00110,46,68.19,Month-to-month,2,0,0
+C00111,6,25.47,One year,2,0,0
+C00112,16,69.98,Month-to-month,1,1,1
+C00113,22,76.36,One year,0,1,0
+C00114,67,46.57,Month-to-month,1,0,0
+C00115,16,87.76,Month-to-month,4,0,0
+C00116,67,27.68,Month-to-month,0,1,0
+C00117,39,40.87,Month-to-month,2,1,0
+C00118,69,93.75,Two year,2,1,1
+C00119,60,34.72,Month-to-month,2,0,0
+C00120,22,44.55,Month-to-month,0,3,0
+C00121,41,85.09,Month-to-month,3,0,0
+C00122,52,92.88,Month-to-month,1,1,1
+C00123,6,25.15,Month-to-month,1,4,1
+C00124,48,32.66,Month-to-month,0,1,1
+C00125,34,64.61,Two year,7,2,0
+C00126,3,79.28,Month-to-month,1,1,1
+C00127,63,65.38,One year,5,2,0
+C00128,20,84.71,One year,1,0,0
+C00129,63,95.6,Month-to-month,3,1,0
+C00130,15,114.95,One year,1,1,0
+C00131,39,54.99,Two year,2,0,0
+C00132,27,36.31,One year,3,0,0
+C00133,65,46.41,Two year,1,2,0
+C00134,69,34.82,One year,2,2,0
+C00135,56,59.42,Month-to-month,2,0,1
+C00136,61,107.26,Two year,0,1,0
+C00137,56,54.71,Month-to-month,1,3,0
+C00138,22,34.88,One year,0,3,1
+C00139,67,72.26,One year,1,1,0
+C00140,39,119.19,Two year,2,3,0
+C00141,25,38.82,Two year,4,1,0
+C00142,14,97.79,Month-to-month,1,1,1
+C00143,52,102.34,One year,1,2,0
+C00144,20,60.13,Month-to-month,0,0,0
+C00145,47,81.96,One year,0,0,0
+C00146,5,63.24,One year,2,0,0
+C00147,46,46.23,Month-to-month,2,0,0
+C00148,47,62.61,Two year,1,1,0
+C00149,38,29.53,Month-to-month,4,0,1
+C00150,48,90.7,Month-to-month,4,1,0
+C00151,72,102.92,Two year,0,0,0
+C00152,61,50.74,One year,0,1,0
+C00153,32,76.65,One year,3,3,0
+C00154,63,43.21,Month-to-month,1,2,0
+C00155,69,32.75,Month-to-month,4,0,1
+C00156,12,86.36,Month-to-month,1,2,0
+C00157,26,33.41,Month-to-month,1,0,0
+C00158,54,98.2,Month-to-month,2,0,1
+C00159,38,47.18,Month-to-month,3,1,0
+C00160,10,101.85,One year,1,1,0
+C00161,35,56.85,Month-to-month,2,0,0
+C00162,27,56.88,One year,0,0,0
+C00163,54,95.06,Two year,3,5,1
+C00164,38,71.03,Month-to-month,2,0,0
+C00165,11,40.1,One year,3,2,1
+C00166,4,105.04,Month-to-month,3,1,0
+C00167,21,54.02,Month-to-month,1,2,1
+C00168,12,30.28,One year,1,2,0
+C00169,64,61.6,Month-to-month,2,1,1
+C00170,20,77.4,Month-to-month,2,0,1
+C00171,46,80.99,Two year,4,0,0
+C00172,10,103.56,Month-to-month,1,0,0
+C00173,32,74.14,One year,1,0,0
+C00174,68,42.37,One year,2,1,0
+C00175,47,46.17,Month-to-month,2,1,0
+C00176,21,30.08,One year,1,0,1
+C00177,54,93.59,Month-to-month,1,3,0
+C00178,37,30.59,Month-to-month,2,1,0
+C00179,17,80.58,Two year,2,2,0
+C00180,72,79.69,Month-to-month,3,2,0
+C00181,68,98.55,One year,4,0,0
+C00182,41,27.46,Month-to-month,2,1,0
+C00183,3,40.29,Month-to-month,0,0,0
+C00184,30,110.96,One year,2,0,0
+C00185,38,77.22,One year,3,1,0
+C00186,67,65.77,Month-to-month,3,2,1
+C00187,53,94.77,One year,0,0,0
+C00188,17,110.25,Month-to-month,2,1,1
+C00189,37,46.3,Month-to-month,2,0,0
+C00190,13,110.15,One year,1,0,0
+C00191,35,30.87,One year,2,2,0
+C00192,39,117.77,Month-to-month,1,0,1
+C00193,37,36.49,One year,2,1,0
+C00194,31,46.62,Month-to-month,5,0,0
+C00195,32,29.66,Two year,3,2,0
+C00196,58,100.37,Two year,4,2,0
+C00197,37,118.42,Month-to-month,2,0,1
+C00198,4,49.7,Month-to-month,1,1,1
+C00199,54,52.56,Two year,3,1,0
+C00200,45,47.9,Two year,0,0,0
+C00201,51,35.48,Month-to-month,1,2,0
+C00202,52,98.74,Month-to-month,4,1,0
+C00203,13,26.07,Month-to-month,2,2,0
+C00204,70,116.78,Two year,2,3,0
+C00205,72,112.73,Two year,0,1,0
+C00206,11,31.84,Two year,1,0,0
+C00207,16,72.95,Month-to-month,3,1,1
+C00208,18,119.29,Two year,0,0,0
+C00209,70,105.26,Month-to-month,1,0,0
+C00210,68,91.51,Month-to-month,4,1,1
+C00211,20,22.25,Month-to-month,2,0,0
+C00212,46,26.84,Month-to-month,2,0,0
+C00213,18,99.4,One year,1,0,0
+C00214,3,57.64,Month-to-month,2,1,1
+C00215,17,86.84,Month-to-month,1,0,1
+C00216,6,93.92,Two year,5,1,0
+C00217,62,62.22,Month-to-month,1,1,0
+C00218,57,34.34,Month-to-month,2,1,0
+C00219,14,58.67,Month-to-month,1,1,0
+C00220,41,107.1,Month-to-month,1,1,1
+C00221,15,53.11,Month-to-month,1,2,0
+C00222,41,26.26,One year,4,3,0
+C00223,65,115.91,Month-to-month,1,0,0
+C00224,64,88.07,Month-to-month,1,1,0
+C00225,60,74.09,Two year,3,2,0
+C00226,18,102.91,Month-to-month,2,0,0
+C00227,14,61.12,One year,1,2,0
+C00228,12,118.51,Month-to-month,1,1,0
+C00229,10,105.76,Two year,2,1,0
+C00230,45,48.05,Month-to-month,5,1,0
+C00231,48,57.1,One year,2,0,0
+C00232,64,47.57,One year,4,0,0
+C00233,7,85.93,One year,0,0,0
+C00234,20,83.93,Two year,1,2,1
+C00235,53,72.25,Month-to-month,0,0,0
+C00236,50,116.58,Month-to-month,0,1,0
+C00237,31,67.23,Two year,2,1,0
+C00238,11,98.37,Two year,1,2,0
+C00239,35,85.81,Month-to-month,3,5,1
+C00240,13,71.82,One year,1,1,0
+C00241,39,24.21,One year,3,2,0
+C00242,65,85.75,One year,2,0,0
+C00243,15,84.26,Two year,0,0,0
+C00244,9,32.49,Two year,2,0,0
+C00245,54,99.59,Month-to-month,1,0,1
+C00246,2,66.7,One year,0,0,0
+C00247,71,52.41,Month-to-month,4,0,0
+C00248,56,102.4,Month-to-month,2,1,1
+C00249,30,54.34,Two year,0,0,0
+C00250,27,82.19,One year,3,0,0
+C00251,28,81.79,Month-to-month,1,0,1
+C00252,29,25.28,One year,2,0,0
+C00253,61,62.28,Month-to-month,4,1,1
+C00254,58,42.28,Month-to-month,4,0,0
+C00255,15,39.96,One year,3,2,0
+C00256,13,85.5,One year,3,0,0
+C00257,39,21.14,Month-to-month,0,1,0
+C00258,47,116.91,Month-to-month,2,0,0
+C00259,53,59.54,One year,2,3,0
+C00260,23,49.88,Month-to-month,3,3,1
+C00261,35,112.0,Two year,0,0,0
+C00262,8,68.67,Month-to-month,3,0,0
+C00263,33,81.43,Two year,1,1,0
+C00264,50,89.59,Month-to-month,0,0,0
+C00265,22,107.14,Month-to-month,1,0,0
+C00266,23,32.97,Month-to-month,2,0,0
+C00267,34,28.17,One year,3,1,0
+C00268,63,119.37,Two year,2,0,0
+C00269,44,20.89,Month-to-month,1,2,1
+C00270,67,90.82,Month-to-month,2,1,1
+C00271,5,81.11,Month-to-month,0,0,0
+C00272,62,75.26,One year,0,0,0
+C00273,4,98.58,Month-to-month,0,2,0
+C00274,24,119.25,Two year,1,3,0
+C00275,31,24.69,Month-to-month,3,0,0
+C00276,18,81.45,One year,2,2,0
+C00277,72,91.68,Two year,0,1,0
+C00278,65,50.59,Month-to-month,3,1,0
+C00279,42,109.29,Month-to-month,2,0,0
+C00280,33,65.7,Two year,1,0,0
+C00281,55,36.45,Month-to-month,1,0,0
+C00282,51,105.44,One year,4,0,0
+C00283,35,114.29,Two year,1,2,0
+C00284,60,29.95,Month-to-month,1,0,0
+C00285,14,95.17,Two year,2,0,0
+C00286,20,41.5,Month-to-month,3,0,1
+C00287,2,20.67,One year,2,0,0
+C00288,9,46.06,Month-to-month,3,2,0
+C00289,15,105.49,Month-to-month,2,2,1
+C00290,45,34.12,Month-to-month,0,0,0
+C00291,62,33.07,Month-to-month,1,0,0
+C00292,43,93.9,Month-to-month,2,0,1
+C00293,33,60.64,Month-to-month,2,1,0
+C00294,20,34.85,One year,6,1,0
+C00295,8,43.0,Month-to-month,1,0,1
+C00296,43,99.46,Month-to-month,1,1,1
+C00297,11,82.33,Month-to-month,1,1,0
+C00298,57,96.09,Month-to-month,2,0,0
+C00299,30,29.78,Month-to-month,0,0,0
+C00300,26,65.81,Month-to-month,0,1,0
+C00301,2,99.71,One year,1,1,0
+C00302,18,46.58,One year,2,1,0
+C00303,1,36.92,One year,2,1,0
+C00304,53,58.18,Month-to-month,0,0,0
+C00305,36,53.34,Two year,3,2,0
+C00306,57,38.55,One year,4,0,0
+C00307,41,115.39,One year,2,0,1
+C00308,69,68.31,Month-to-month,2,1,0
+C00309,57,80.81,Month-to-month,0,0,0
+C00310,11,32.11,Month-to-month,0,0,0
+C00311,9,81.0,Month-to-month,0,2,0
+C00312,65,75.53,One year,0,1,0
+C00313,20,113.19,Month-to-month,0,0,1
+C00314,56,61.23,Month-to-month,0,1,0
+C00315,46,98.21,Month-to-month,4,0,0
+C00316,51,50.42,Month-to-month,2,1,0
+C00317,20,77.89,Month-to-month,3,1,0
+C00318,23,112.7,Month-to-month,3,0,0
+C00319,40,82.51,Month-to-month,3,0,0
+C00320,2,91.12,Month-to-month,0,1,0
+C00321,23,107.6,One year,2,1,1
+C00322,37,112.54,Two year,2,1,0
+C00323,15,40.83,Two year,2,0,0
+C00324,21,39.58,One year,1,1,0
+C00325,71,75.05,Month-to-month,3,0,0
+C00326,21,119.55,One year,2,0,0
+C00327,65,69.02,Two year,3,3,0
+C00328,67,53.09,Month-to-month,2,1,0
+C00329,49,73.73,Month-to-month,2,0,1
+C00330,12,26.44,One year,4,0,0
+C00331,15,37.72,Month-to-month,2,0,1
+C00332,68,34.89,One year,2,1,0
+C00333,1,22.79,Month-to-month,2,0,0
+C00334,37,92.22,Month-to-month,1,0,1
+C00335,43,52.55,One year,2,2,0
+C00336,61,36.85,One year,0,0,0
+C00337,65,71.22,One year,2,2,0
+C00338,21,52.34,Two year,1,2,0
+C00339,37,59.3,Two year,2,0,0
+C00340,46,51.55,Month-to-month,2,0,0
+C00341,70,20.4,Two year,0,1,0
+C00342,41,88.83,Month-to-month,0,0,0
+C00343,9,31.07,Month-to-month,1,0,0
+C00344,67,41.91,Two year,2,1,0
+C00345,37,39.03,Month-to-month,2,0,0
+C00346,13,53.14,Two year,3,0,0
+C00347,14,36.02,Month-to-month,2,1,1
+C00348,15,54.7,Month-to-month,3,1,0
+C00349,52,44.33,Month-to-month,8,1,1
+C00350,69,26.12,One year,0,1,0
+C00351,32,107.06,Two year,1,0,0
+C00352,8,50.56,Month-to-month,3,1,1
+C00353,64,29.53,Month-to-month,2,1,1
+C00354,46,72.15,Month-to-month,2,2,0
+C00355,42,32.33,Month-to-month,4,1,1
+C00356,5,97.31,One year,1,0,0
+C00357,70,26.16,One year,2,1,0
+C00358,6,66.46,Month-to-month,2,0,0
+C00359,44,114.38,Month-to-month,3,0,0
+C00360,43,35.9,One year,3,1,0
+C00361,37,40.14,Month-to-month,1,0,0
+C00362,40,80.05,Month-to-month,2,0,0
+C00363,29,117.99,One year,0,0,0
+C00364,42,58.58,Month-to-month,2,0,0
+C00365,27,84.86,Month-to-month,0,0,0
+C00366,35,35.23,Month-to-month,2,0,1
+C00367,49,84.14,One year,2,2,0
+C00368,54,45.27,Month-to-month,3,0,0
+C00369,12,81.33,Two year,2,0,1
+C00370,72,28.87,Month-to-month,1,0,0
+C00371,7,72.5,Month-to-month,1,0,0
+C00372,20,43.74,One year,2,2,1
+C00373,25,88.17,Month-to-month,5,0,1
+C00374,24,94.77,Month-to-month,3,2,0
+C00375,26,104.81,Month-to-month,4,1,1
+C00376,24,119.24,One year,1,1,0
+C00377,32,65.94,Month-to-month,2,1,1
+C00378,55,87.06,Two year,2,1,0
+C00379,60,21.84,Month-to-month,1,1,0
+C00380,26,110.51,Month-to-month,4,0,0
+C00381,19,81.57,Month-to-month,2,1,1
+C00382,49,62.13,Month-to-month,1,1,0
+C00383,5,63.43,Two year,2,1,0
+C00384,33,95.8,Month-to-month,1,2,0
+C00385,16,103.35,Two year,0,1,1
+C00386,44,100.79,Month-to-month,3,0,0
+C00387,6,71.06,Month-to-month,3,0,1
+C00388,60,57.11,Month-to-month,1,3,0
+C00389,20,114.55,One year,3,0,1
+C00390,38,83.42,Month-to-month,0,1,0
+C00391,42,74.37,One year,2,2,1
+C00392,35,79.83,Two year,1,0,0
+C00393,33,82.99,One year,5,3,1
+C00394,20,91.31,Month-to-month,0,0,0
+C00395,56,75.32,One year,1,3,0
+C00396,38,107.54,Month-to-month,2,1,1
+C00397,16,105.97,Month-to-month,0,0,0
+C00398,19,64.23,Month-to-month,2,4,0
+C00399,32,36.85,Two year,2,2,0
+C00400,61,77.67,Month-to-month,0,2,0
+C00401,70,82.07,One year,1,0,0
+C00402,28,72.34,One year,1,1,1
+C00403,29,109.06,Month-to-month,1,0,0
+C00404,10,29.3,Month-to-month,5,3,1
+C00405,40,48.74,One year,0,0,0
+C00406,18,106.58,Month-to-month,2,1,1
+C00407,60,113.94,Month-to-month,1,2,1
+C00408,39,62.59,Month-to-month,3,1,0
+C00409,16,39.26,Two year,1,2,0
+C00410,66,62.03,Month-to-month,3,2,1
+C00411,59,65.62,Month-to-month,0,0,0
+C00412,22,71.96,Month-to-month,0,2,0
+C00413,9,47.44,Month-to-month,0,0,0
+C00414,20,51.26,Two year,0,1,1
+C00415,28,85.56,Month-to-month,6,0,0
+C00416,30,82.18,One year,0,0,1
+C00417,60,86.21,One year,0,1,0
+C00418,70,57.73,Month-to-month,1,0,0
+C00419,54,53.65,One year,2,0,0
+C00420,61,55.15,Two year,4,1,0
+C00421,10,115.12,One year,2,0,0
+C00422,11,59.52,One year,5,1,0
+C00423,66,80.61,Month-to-month,1,1,0
+C00424,45,72.28,Two year,4,2,0
+C00425,17,107.62,Month-to-month,0,1,0
+C00426,58,56.91,One year,2,0,0
+C00427,13,63.41,Month-to-month,4,0,0
+C00428,56,104.28,One year,2,0,0
+C00429,64,36.1,Two year,0,1,0
+C00430,36,79.43,One year,4,2,1
+C00431,48,59.99,Month-to-month,1,0,0
+C00432,53,118.58,One year,0,1,0
+C00433,64,92.14,Two year,4,0,0
+C00434,43,21.06,One year,0,0,0
+C00435,22,103.95,Two year,0,0,1
+C00436,15,90.32,Two year,2,1,0
+C00437,26,76.1,Two year,3,1,0
+C00438,5,43.61,Month-to-month,2,1,1
+C00439,51,34.93,Month-to-month,1,1,1
+C00440,27,82.84,Two year,2,2,0
+C00441,52,63.99,Two year,2,0,0
+C00442,5,106.16,Month-to-month,2,1,0
+C00443,24,46.24,Month-to-month,1,1,0
+C00444,29,83.75,Month-to-month,2,3,1
+C00445,7,44.88,One year,0,0,0
+C00446,60,83.63,Two year,0,2,0
+C00447,44,24.83,One year,3,0,0
+C00448,61,59.17,Month-to-month,3,0,0
+C00449,58,37.27,Month-to-month,1,0,0
+C00450,3,80.59,Two year,0,2,0
+C00451,63,51.67,Month-to-month,1,0,0
+C00452,6,97.15,Month-to-month,0,0,0
+C00453,63,31.46,Month-to-month,2,1,0
+C00454,49,75.62,Two year,2,0,0
+C00455,59,79.37,Month-to-month,2,0,0
+C00456,36,22.21,Month-to-month,2,2,1
+C00457,12,23.6,Month-to-month,0,2,0
+C00458,11,50.82,Two year,3,1,0
+C00459,9,80.91,Month-to-month,0,0,0
+C00460,58,116.26,Month-to-month,2,0,0
+C00461,39,29.08,Month-to-month,2,2,1
+C00462,16,90.32,Month-to-month,1,2,0
+C00463,9,89.27,Two year,2,1,1
+C00464,6,86.95,One year,2,0,0
+C00465,19,71.61,Month-to-month,3,1,1
+C00466,54,116.68,Two year,3,4,0
+C00467,65,70.18,Month-to-month,1,0,0
+C00468,44,103.83,Two year,0,1,0
+C00469,72,46.25,Month-to-month,2,1,0
+C00470,29,100.63,Month-to-month,0,0,0
+C00471,24,119.65,Two year,1,1,0
+C00472,50,111.01,Two year,1,1,0
+C00473,10,50.41,One year,2,0,0
+C00474,66,104.62,One year,2,2,0
+C00475,57,29.53,Two year,3,0,0
+C00476,3,87.77,One year,1,1,0
+C00477,14,54.21,Month-to-month,1,1,1
+C00478,46,85.87,Month-to-month,2,2,1
+C00479,54,61.22,One year,3,2,0
+C00480,16,20.9,One year,3,2,0
+C00481,54,43.13,Two year,2,0,0
+C00482,35,24.24,Month-to-month,2,1,0
+C00483,49,62.73,Month-to-month,2,1,1
+C00484,31,104.01,Month-to-month,1,1,0
+C00485,33,93.8,Two year,3,0,1
+C00486,29,98.89,Month-to-month,0,1,1
+C00487,12,100.72,Two year,3,1,1
+C00488,14,57.19,Month-to-month,3,0,0
+C00489,13,70.6,Month-to-month,2,1,1
+C00490,58,70.85,Two year,0,1,0
+C00491,31,31.32,Month-to-month,1,2,1
+C00492,28,79.81,Two year,1,0,0
+C00493,62,92.02,Month-to-month,2,1,0
+C00494,64,81.1,Month-to-month,1,0,0
+C00495,17,94.6,One year,1,0,0
+C00496,26,31.89,Two year,0,1,0
+C00497,30,96.14,Month-to-month,1,0,1
+C00498,61,40.81,Month-to-month,4,1,0
+C00499,49,107.68,One year,0,0,0
+C00500,40,44.49,Two year,1,1,0
+C00501,17,69.2,Two year,3,0,0
+C00502,28,68.73,Two year,5,0,1
+C00503,3,46.89,Month-to-month,1,0,0
+C00504,51,56.17,One year,2,0,0
+C00505,67,38.56,Two year,2,1,1
+C00506,57,77.01,Two year,3,1,0
+C00507,23,111.3,Two year,1,0,1
+C00508,35,51.66,Two year,3,2,0
+C00509,69,70.81,Two year,3,0,0
+C00510,31,106.19,Month-to-month,2,1,1
+C00511,61,65.25,Month-to-month,1,2,0
+C00512,42,103.13,Two year,0,1,0
+C00513,36,64.64,Month-to-month,2,5,0
+C00514,43,64.02,Month-to-month,1,0,0
+C00515,17,35.72,Month-to-month,2,0,0
+C00516,31,32.5,One year,3,1,0
+C00517,22,81.15,Two year,1,1,1
+C00518,55,102.73,Two year,2,1,0
+C00519,45,33.54,Month-to-month,0,0,0
+C00520,29,111.01,Month-to-month,6,1,1
+C00521,60,55.89,Month-to-month,1,0,1
+C00522,33,62.53,Two year,1,0,0
+C00523,69,109.45,Month-to-month,2,1,0
+C00524,44,109.63,One year,1,1,0
+C00525,64,72.49,One year,2,0,0
+C00526,72,47.68,One year,3,2,0
+C00527,24,37.19,One year,4,0,0
+C00528,19,47.16,One year,2,3,0
+C00529,61,98.06,One year,0,0,0
+C00530,17,52.46,Month-to-month,1,0,0
+C00531,55,89.46,Month-to-month,0,2,0
+C00532,13,39.52,Month-to-month,3,0,1
+C00533,63,67.85,Month-to-month,0,0,0
+C00534,50,55.21,One year,3,0,0
+C00535,38,70.36,Month-to-month,2,1,1
+C00536,33,76.99,Two year,2,0,0
+C00537,46,119.09,Month-to-month,2,0,1
+C00538,28,109.99,One year,1,0,0
+C00539,29,89.59,Month-to-month,3,1,0
+C00540,15,35.37,Month-to-month,2,2,1
+C00541,12,111.9,Month-to-month,0,1,1
+C00542,65,109.26,One year,2,1,0
+C00543,54,108.67,Month-to-month,0,1,1
+C00544,32,67.9,One year,3,0,1
+C00545,60,37.07,One year,0,0,0
+C00546,44,95.44,Two year,0,1,0
+C00547,44,58.85,One year,2,0,0
+C00548,9,54.46,One year,1,0,0
+C00549,39,59.08,Two year,2,0,0
+C00550,8,75.91,Month-to-month,2,0,0
+C00551,50,53.35,One year,2,1,0
+C00552,5,88.99,Month-to-month,2,4,1
+C00553,38,84.77,One year,1,1,0
+C00554,27,70.89,Month-to-month,1,0,0
+C00555,10,25.4,Month-to-month,4,0,0
+C00556,35,113.65,One year,4,2,0
+C00557,15,61.17,Month-to-month,2,1,1
+C00558,18,64.95,Month-to-month,2,0,0
+C00559,65,65.6,Month-to-month,2,0,1
+C00560,26,56.5,Two year,2,1,0
+C00561,30,87.46,Month-to-month,1,0,0
+C00562,1,21.39,Month-to-month,2,0,0
+C00563,22,107.35,Two year,0,2,0
+C00564,26,30.24,Two year,1,2,0
+C00565,52,119.97,Month-to-month,2,0,1
+C00566,9,82.81,Month-to-month,4,1,1
+C00567,67,26.62,Month-to-month,2,0,0
+C00568,10,76.24,Two year,1,3,1
+C00569,48,53.13,Month-to-month,2,0,1
+C00570,1,115.3,Month-to-month,0,1,1
+C00571,60,95.55,Month-to-month,0,1,0
+C00572,51,70.7,One year,1,0,0
+C00573,61,62.98,Month-to-month,1,0,0
+C00574,68,119.59,One year,4,1,0
+C00575,61,86.74,Month-to-month,2,1,0
+C00576,45,71.39,One year,1,0,0
+C00577,61,59.79,Two year,1,1,0
+C00578,7,52.46,Month-to-month,1,2,1
+C00579,47,90.54,Month-to-month,2,0,0
+C00580,72,78.79,Month-to-month,2,2,0
+C00581,28,104.82,One year,5,1,1
+C00582,71,75.36,Month-to-month,4,1,0
+C00583,37,78.23,One year,0,3,0
+C00584,34,67.74,Month-to-month,4,1,0
+C00585,22,96.26,One year,2,1,0
+C00586,8,61.5,One year,2,1,0
+C00587,64,105.19,Month-to-month,2,2,0
+C00588,52,52.7,Month-to-month,3,1,0
+C00589,29,89.26,One year,2,0,0
+C00590,70,109.3,Month-to-month,3,0,0
+C00591,14,96.91,One year,1,1,1
+C00592,57,54.26,Two year,1,0,1
+C00593,33,90.63,Month-to-month,1,0,0
+C00594,45,40.7,Month-to-month,1,3,0
+C00595,3,25.82,Month-to-month,3,2,1
+C00596,44,99.14,Month-to-month,0,2,0
+C00597,49,100.8,Two year,3,0,0
+C00598,71,22.29,Two year,2,2,0
+C00599,25,114.78,Month-to-month,1,4,1
+C00600,6,64.59,Two year,1,1,0
+C00601,5,110.53,Month-to-month,3,4,1
+C00602,11,98.82,Two year,1,0,0
+C00603,22,110.07,Two year,1,0,0
+C00604,60,103.34,Month-to-month,3,0,0
+C00605,15,117.4,One year,1,2,1
+C00606,11,82.91,One year,1,0,0
+C00607,3,42.73,Month-to-month,0,1,1
+C00608,28,58.96,Month-to-month,1,3,0
+C00609,44,95.19,One year,3,0,0
+C00610,21,35.7,Month-to-month,1,0,0
+C00611,36,112.98,Month-to-month,3,2,1
+C00612,18,40.53,Month-to-month,2,0,0
+C00613,58,107.6,One year,2,1,0
+C00614,2,68.37,Month-to-month,3,0,0
+C00615,15,104.06,Month-to-month,3,1,1
+C00616,41,115.83,Month-to-month,2,0,0
+C00617,61,62.21,Month-to-month,0,0,0
+C00618,29,89.66,One year,0,0,0
+C00619,6,42.67,Month-to-month,2,0,0
+C00620,40,100.08,One year,1,1,0
+C00621,20,101.99,Month-to-month,5,0,0
+C00622,22,49.52,One year,1,2,0
+C00623,67,22.41,Month-to-month,2,0,0
+C00624,68,63.12,Two year,1,3,0
+C00625,19,37.0,Month-to-month,1,1,0
+C00626,43,101.86,Two year,2,0,0
+C00627,39,46.11,Month-to-month,1,2,0
+C00628,70,114.37,Month-to-month,1,0,1
+C00629,69,117.18,One year,2,1,0
+C00630,26,110.88,Month-to-month,2,0,0
+C00631,2,79.96,Month-to-month,1,0,0
+C00632,1,46.74,Two year,2,0,0
+C00633,1,100.73,One year,2,1,0
+C00634,57,90.16,One year,4,1,0
+C00635,54,117.72,Two year,3,0,0
+C00636,60,57.73,Month-to-month,1,1,0
+C00637,11,25.88,Month-to-month,2,3,0
+C00638,5,119.84,Two year,3,2,1
+C00639,13,103.83,Month-to-month,1,0,0
+C00640,46,42.15,Month-to-month,1,0,1
+C00641,1,92.56,Month-to-month,1,0,0
+C00642,48,20.07,Month-to-month,1,0,0
+C00643,65,75.78,Month-to-month,1,2,0
+C00644,11,56.28,Month-to-month,1,2,0
+C00645,54,58.13,One year,0,2,0
+C00646,40,44.45,One year,0,0,0
+C00647,68,47.48,Two year,2,0,0
+C00648,18,65.47,Month-to-month,1,1,0
+C00649,17,44.81,Month-to-month,4,0,0
+C00650,2,66.64,One year,1,0,0
+C00651,51,77.73,Month-to-month,0,1,0
+C00652,63,91.11,Month-to-month,2,1,0
+C00653,2,87.71,One year,3,2,1
+C00654,36,44.2,One year,1,0,0
+C00655,53,23.92,Month-to-month,2,0,1
+C00656,57,103.27,One year,2,2,0
+C00657,67,107.23,One year,2,2,0
+C00658,53,117.89,Two year,0,2,0
+C00659,67,115.97,Month-to-month,1,0,0
+C00660,72,83.38,One year,2,0,0
+C00661,67,109.43,One year,3,0,0
+C00662,32,64.8,Month-to-month,1,0,0
+C00663,30,98.73,One year,2,0,0
+C00664,31,115.53,One year,1,1,0
+C00665,69,99.63,Month-to-month,0,0,0
+C00666,21,61.58,Month-to-month,2,1,0
+C00667,55,57.78,Month-to-month,2,0,0
+C00668,46,49.15,One year,1,2,1
+C00669,5,56.71,Month-to-month,2,4,0
+C00670,36,102.06,Month-to-month,3,0,1
+C00671,15,90.15,Month-to-month,0,1,0
+C00672,53,44.99,One year,1,0,0
+C00673,33,91.15,One year,5,0,0
+C00674,26,57.94,Month-to-month,3,0,1
+C00675,5,75.78,Month-to-month,3,0,0
+C00676,10,57.04,Month-to-month,0,0,1
+C00677,56,72.16,Month-to-month,6,1,0
+C00678,63,92.98,One year,1,1,0
+C00679,21,93.11,Month-to-month,1,0,0
+C00680,60,95.32,One year,1,1,0
+C00681,40,59.1,One year,1,0,0
+C00682,26,89.05,Two year,2,1,0
+C00683,33,43.87,Month-to-month,2,0,1
+C00684,50,67.74,Month-to-month,0,1,0
+C00685,66,78.31,Month-to-month,1,1,1
+C00686,36,88.65,Two year,0,0,0
+C00687,25,111.2,One year,1,1,0
+C00688,55,50.48,One year,1,0,0
+C00689,38,104.53,One year,2,2,0
+C00690,29,51.11,Month-to-month,2,1,1
+C00691,34,75.19,One year,2,1,0
+C00692,39,102.81,Two year,3,1,0
+C00693,11,92.31,Month-to-month,3,2,1
+C00694,5,106.29,Two year,2,0,0
+C00695,48,101.49,Two year,2,1,1
+C00696,13,47.63,Two year,0,1,0
+C00697,39,119.29,Two year,0,3,0
+C00698,57,113.7,Month-to-month,4,1,0
+C00699,16,63.02,One year,5,1,0
+C00700,28,24.72,Month-to-month,0,1,1
+C00701,71,50.35,One year,3,0,0
+C00702,3,103.62,Month-to-month,5,0,0
+C00703,55,115.09,Two year,3,2,1
+C00704,13,103.17,Month-to-month,1,1,1
+C00705,66,59.67,Month-to-month,1,0,0
+C00706,30,25.65,Month-to-month,2,0,0
+C00707,1,71.76,One year,1,1,0
+C00708,52,57.64,Month-to-month,4,0,0
+C00709,11,32.3,Month-to-month,1,3,0
+C00710,27,30.59,Month-to-month,2,2,1
+C00711,37,35.3,Month-to-month,3,1,0
+C00712,54,40.58,Two year,1,2,0
+C00713,31,95.38,Month-to-month,5,2,0
+C00714,62,58.17,Month-to-month,2,0,0
+C00715,35,63.69,Month-to-month,2,3,0
+C00716,25,79.84,Month-to-month,3,1,0
+C00717,25,116.01,Month-to-month,0,1,0
+C00718,58,95.65,Month-to-month,3,0,0
+C00719,48,84.57,Month-to-month,0,2,1
+C00720,10,94.38,Month-to-month,1,1,1
+C00721,55,91.93,Month-to-month,1,0,0
+C00722,30,89.02,One year,3,0,0
+C00723,26,69.64,Month-to-month,2,0,0
+C00724,8,76.68,One year,2,1,1
+C00725,72,66.15,One year,1,1,0
+C00726,4,59.5,Two year,3,0,0
+C00727,72,47.08,Month-to-month,1,0,0
+C00728,5,55.52,One year,1,0,0
+C00729,37,62.85,Two year,0,3,0
+C00730,8,77.94,Two year,1,2,0
+C00731,36,69.99,Two year,1,1,0
+C00732,61,30.79,Month-to-month,3,0,0
+C00733,43,54.0,Two year,0,2,0
+C00734,40,57.62,Two year,3,1,0
+C00735,9,90.69,Month-to-month,1,2,0
+C00736,69,53.29,Month-to-month,2,4,1
+C00737,28,20.8,Two year,2,1,1
+C00738,39,28.43,Month-to-month,3,0,1
+C00739,65,69.7,One year,2,0,0
+C00740,46,38.85,Month-to-month,1,0,0
+C00741,53,69.46,One year,1,0,0
+C00742,14,77.42,Month-to-month,4,3,1
+C00743,34,113.34,One year,2,1,1
+C00744,39,85.56,Month-to-month,1,0,1
+C00745,13,23.1,Two year,1,1,0
+C00746,28,58.07,Month-to-month,2,1,1
+C00747,60,99.35,Month-to-month,2,3,0
+C00748,68,46.06,Month-to-month,0,0,1
+C00749,60,112.5,Month-to-month,3,1,1
+C00750,68,72.9,Two year,2,0,0
+C00751,72,29.24,Month-to-month,0,3,0
+C00752,15,44.17,Month-to-month,2,1,0
+C00753,62,110.63,Two year,1,0,0
+C00754,45,119.15,Month-to-month,2,0,1
+C00755,62,106.3,Month-to-month,1,0,0
+C00756,46,52.07,One year,3,1,0
+C00757,9,96.88,Month-to-month,3,1,0
+C00758,41,42.22,Two year,1,0,0
+C00759,55,58.45,One year,4,4,0
+C00760,9,89.72,Month-to-month,0,1,1
+C00761,37,116.89,One year,0,1,0
+C00762,48,63.92,Two year,0,1,0
+C00763,34,69.58,Month-to-month,1,0,1
+C00764,58,42.02,One year,2,2,0
+C00765,10,60.32,Month-to-month,1,0,0
+C00766,25,26.3,Month-to-month,2,0,0
+C00767,69,105.86,One year,3,0,0
+C00768,38,22.33,Month-to-month,2,0,1
+C00769,14,88.35,Month-to-month,1,1,0
+C00770,9,47.32,Month-to-month,1,1,0
+C00771,43,67.61,One year,2,0,0
+C00772,68,48.16,One year,2,0,0
+C00773,4,60.01,Month-to-month,1,2,0
+C00774,8,74.68,Month-to-month,5,1,1
+C00775,28,84.09,Two year,2,1,0
+C00776,16,114.03,Month-to-month,2,1,0
+C00777,9,53.22,Month-to-month,2,1,0
+C00778,22,78.49,Month-to-month,5,1,1
+C00779,47,110.17,One year,4,1,0
+C00780,60,49.02,Month-to-month,0,2,0
+C00781,23,106.5,Two year,2,2,0
+C00782,51,115.76,One year,0,2,1
+C00783,60,104.75,Month-to-month,3,1,0
+C00784,1,76.99,One year,0,2,0
+C00785,62,92.21,Month-to-month,0,0,0
+C00786,14,68.11,Month-to-month,1,1,0
+C00787,50,79.73,One year,2,0,0
+C00788,55,117.45,Month-to-month,3,0,1
+C00789,61,45.11,Two year,0,0,0
+C00790,30,99.25,One year,2,1,1
+C00791,48,70.62,Month-to-month,4,0,0
+C00792,2,37.69,Two year,3,0,0
+C00793,33,84.35,Month-to-month,3,1,0
+C00794,70,99.24,Month-to-month,0,0,0
+C00795,12,76.88,Month-to-month,2,1,1
+C00796,11,103.74,Two year,6,0,1
+C00797,51,56.59,Month-to-month,5,1,1
+C00798,37,111.38,Month-to-month,0,0,0
+C00799,33,84.83,Month-to-month,2,0,1
+C00800,18,100.32,Month-to-month,0,0,0
+C00801,13,47.3,Month-to-month,1,2,0
+C00802,54,64.61,One year,1,2,0
+C00803,26,110.96,Two year,0,1,0
+C00804,56,25.09,One year,3,2,0
+C00805,32,60.4,Month-to-month,0,1,0
+C00806,29,98.03,Month-to-month,6,1,1
+C00807,17,94.38,Month-to-month,0,0,0
+C00808,48,105.16,Month-to-month,0,0,0
+C00809,21,93.94,One year,3,3,1
+C00810,66,114.71,Month-to-month,0,0,0
+C00811,30,69.83,Two year,3,0,0
+C00812,59,82.43,Month-to-month,3,0,0
+C00813,34,104.77,One year,4,2,1
+C00814,30,90.17,Two year,2,1,1
+C00815,33,30.21,One year,3,1,0
+C00816,32,56.7,Two year,0,1,1
+C00817,35,75.26,Two year,3,0,0
+C00818,64,95.47,One year,0,0,0
+C00819,51,74.36,Month-to-month,2,3,0
+C00820,3,97.75,Month-to-month,1,1,0
+C00821,5,103.76,Two year,0,1,0
+C00822,2,46.51,Month-to-month,3,1,1
+C00823,50,81.61,Two year,2,0,0
+C00824,15,75.71,Month-to-month,0,0,0
+C00825,28,42.73,One year,1,1,0
+C00826,60,68.99,Month-to-month,4,2,1
+C00827,10,74.86,Two year,4,1,0
+C00828,12,101.73,Month-to-month,2,2,0
+C00829,6,66.1,Month-to-month,3,0,0
+C00830,21,28.09,Two year,2,0,0
+C00831,7,68.73,Month-to-month,1,0,0
+C00832,46,103.8,Month-to-month,6,2,1
+C00833,54,77.13,Two year,2,1,0
+C00834,14,51.89,Two year,3,0,0
+C00835,38,112.1,Month-to-month,1,0,0
+C00836,22,35.57,One year,0,1,0
+C00837,6,52.69,Month-to-month,1,0,0
+C00838,34,63.71,Month-to-month,2,1,0
+C00839,51,93.8,One year,1,4,0
+C00840,17,103.57,Month-to-month,1,0,0
+C00841,57,25.86,Month-to-month,1,1,1
+C00842,72,99.2,Month-to-month,3,1,0
+C00843,5,92.05,Two year,3,1,0
+C00844,12,109.47,One year,0,2,0
+C00845,21,110.04,Month-to-month,1,0,1
+C00846,62,97.75,Two year,3,1,0
+C00847,11,39.02,Two year,1,1,1
+C00848,34,51.39,Month-to-month,2,0,0
+C00849,39,113.63,Two year,2,0,0
+C00850,10,79.82,Month-to-month,1,1,0
+C00851,4,73.88,Month-to-month,1,1,1
+C00852,9,111.57,Month-to-month,2,1,1
+C00853,5,107.42,Month-to-month,2,0,1
+C00854,37,92.75,One year,3,2,0
+C00855,68,108.23,One year,3,0,0
+C00856,26,31.38,Two year,3,0,0
+C00857,19,95.75,Month-to-month,0,4,0
+C00858,17,116.56,Month-to-month,2,1,1
+C00859,71,24.9,Month-to-month,4,2,1
+C00860,70,42.3,Month-to-month,3,3,0
+C00861,47,99.4,Two year,0,1,0
+C00862,34,72.0,One year,8,1,1
+C00863,12,28.66,One year,0,0,0
+C00864,67,46.8,One year,0,2,0
+C00865,1,52.41,Month-to-month,3,0,0
+C00866,12,52.11,Month-to-month,1,1,0
+C00867,49,107.77,Month-to-month,2,0,0
+C00868,14,86.2,Two year,2,1,0
+C00869,8,93.49,Month-to-month,2,0,0
+C00870,43,21.36,Month-to-month,1,0,0
+C00871,2,62.75,One year,1,2,0
+C00872,20,51.78,Month-to-month,0,0,0
+C00873,47,105.19,Month-to-month,0,2,1
+C00874,14,115.39,Month-to-month,1,1,0
+C00875,55,62.33,Month-to-month,2,0,1
+C00876,7,117.31,Month-to-month,0,1,1
+C00877,45,21.44,Two year,0,2,0
+C00878,6,52.57,One year,3,0,1
+C00879,53,97.49,Month-to-month,0,0,0
+C00880,55,56.01,One year,0,1,0
+C00881,58,112.1,One year,1,0,0
+C00882,21,41.85,One year,3,2,0
+C00883,18,99.57,Two year,0,1,0
+C00884,71,40.17,Two year,1,1,0
+C00885,53,39.71,Month-to-month,2,0,0
+C00886,14,64.57,Month-to-month,3,2,1
+C00887,3,114.49,Month-to-month,1,0,1
+C00888,26,78.55,Month-to-month,1,0,0
+C00889,48,83.5,Two year,3,1,0
+C00890,27,20.97,One year,3,1,0
+C00891,59,25.66,Month-to-month,0,2,0
+C00892,37,26.69,Two year,1,0,0
+C00893,72,101.96,One year,2,1,0
+C00894,63,43.69,Month-to-month,4,0,1
+C00895,34,52.88,Two year,1,4,0
+C00896,61,81.0,Month-to-month,1,1,0
+C00897,33,78.4,Month-to-month,2,2,1
+C00898,1,61.05,Month-to-month,1,2,1
+C00899,23,20.43,Two year,4,1,0
+C00900,30,64.96,Month-to-month,2,0,0
+C00901,71,93.89,Month-to-month,1,1,1
+C00902,60,43.52,One year,1,1,0
+C00903,11,90.84,Two year,1,2,0
+C00904,1,21.52,Month-to-month,1,0,0
+C00905,39,110.8,Month-to-month,1,1,0
+C00906,39,115.0,Two year,1,1,0
+C00907,53,20.25,One year,1,0,1
+C00908,19,65.78,Month-to-month,2,3,0
+C00909,59,61.38,Month-to-month,2,3,1
+C00910,30,104.19,Month-to-month,1,0,0
+C00911,25,74.07,One year,2,2,1
+C00912,31,81.14,One year,4,0,0
+C00913,69,40.25,One year,2,3,0
+C00914,29,27.71,Month-to-month,1,2,0
+C00915,41,89.23,Two year,1,0,0
+C00916,65,82.07,Month-to-month,3,1,0
+C00917,2,103.23,Two year,1,1,0
+C00918,39,104.47,Month-to-month,1,2,0
+C00919,52,83.1,Month-to-month,1,1,0
+C00920,66,73.84,Month-to-month,0,0,0
+C00921,5,111.4,Month-to-month,1,0,1
+C00922,53,100.13,Month-to-month,2,1,0
+C00923,58,108.24,One year,4,2,1
+C00924,26,119.58,Two year,2,2,0
+C00925,54,60.35,Month-to-month,1,0,1
+C00926,36,91.69,Month-to-month,0,0,0
+C00927,48,88.81,Month-to-month,3,1,1
+C00928,29,37.41,Two year,1,2,0
+C00929,13,83.65,Month-to-month,3,0,1
+C00930,60,62.81,Month-to-month,1,0,0
+C00931,16,65.06,Month-to-month,2,0,0
+C00932,14,38.01,Month-to-month,2,2,1
+C00933,64,94.47,One year,1,1,0
+C00934,68,89.79,Month-to-month,3,0,0
+C00935,44,73.23,Month-to-month,0,0,1
+C00936,42,35.67,Two year,0,0,0
+C00937,26,75.69,Month-to-month,1,0,0
+C00938,45,30.01,One year,0,0,0
+C00939,44,53.94,Month-to-month,2,1,0
+C00940,38,57.24,Two year,1,0,0
+C00941,48,108.34,One year,3,0,0
+C00942,40,61.56,Month-to-month,2,0,1
+C00943,64,79.85,Two year,2,0,0
+C00944,49,107.48,Month-to-month,3,0,0
+C00945,28,62.58,Month-to-month,1,0,0
+C00946,48,108.37,One year,0,1,0
+C00947,17,33.65,One year,2,0,0
+C00948,16,56.48,Month-to-month,2,1,0
+C00949,60,29.47,Month-to-month,2,1,0
+C00950,42,76.09,Month-to-month,1,3,1
+C00951,4,115.73,One year,3,1,0
+C00952,26,85.7,Two year,3,1,0
+C00953,71,82.61,Month-to-month,1,1,1
+C00954,46,47.82,Two year,0,1,0
+C00955,63,113.11,Month-to-month,1,0,0
+C00956,40,67.15,One year,2,1,0
+C00957,4,46.7,Two year,4,0,1
+C00958,13,118.77,One year,0,0,0
+C00959,7,62.31,Month-to-month,1,1,1
+C00960,53,57.15,Month-to-month,2,1,0
+C00961,55,23.5,Month-to-month,1,1,0
+C00962,33,37.83,One year,3,0,0
+C00963,53,100.92,Two year,4,1,0
+C00964,40,68.27,Month-to-month,3,0,0
+C00965,54,115.49,Month-to-month,1,1,0
+C00966,49,28.39,Month-to-month,2,0,0
+C00967,33,81.59,One year,2,2,0
+C00968,48,92.0,One year,2,1,0
+C00969,23,82.12,Month-to-month,1,1,0
+C00970,54,72.99,One year,1,1,0
+C00971,66,77.83,Month-to-month,0,0,1
+C00972,15,88.95,One year,6,1,1
+C00973,49,106.33,Month-to-month,2,0,1
+C00974,8,53.63,Month-to-month,1,0,0
+C00975,28,65.97,One year,3,1,0
+C00976,49,83.59,One year,0,1,0
+C00977,20,51.42,Month-to-month,2,2,0
+C00978,17,37.88,One year,4,1,0
+C00979,28,116.62,Month-to-month,3,0,0
+C00980,9,39.47,Month-to-month,2,4,1
+C00981,46,43.27,Two year,4,1,0
+C00982,10,81.87,Two year,1,2,0
+C00983,24,27.74,Month-to-month,2,2,0
+C00984,23,23.4,Two year,3,2,0
+C00985,70,26.4,One year,3,1,0
+C00986,72,32.33,Month-to-month,2,0,0
+C00987,6,62.92,Month-to-month,3,0,1
+C00988,12,102.93,Month-to-month,3,3,1
+C00989,53,54.2,One year,2,0,0
+C00990,22,62.75,Two year,4,1,0
+C00991,47,80.03,Month-to-month,1,1,1
+C00992,67,50.21,Month-to-month,1,2,0
+C00993,12,63.25,Month-to-month,2,1,1
+C00994,70,58.63,Month-to-month,2,2,1
+C00995,4,54.19,Two year,2,0,0
+C00996,17,58.84,Month-to-month,2,0,0
+C00997,37,21.11,One year,2,0,0
+C00998,64,108.63,Month-to-month,2,1,0
+C00999,40,117.73,One year,4,1,1
+C01000,11,106.25,One year,3,2,1
+C01001,18,20.57,One year,1,1,0
+C01002,55,95.09,Month-to-month,4,4,0
+C01003,41,77.31,One year,2,0,0
+C01004,1,29.42,One year,2,2,0
+C01005,37,113.29,One year,3,1,0
+C01006,30,97.62,One year,4,0,0
+C01007,1,34.53,Two year,3,1,1
+C01008,18,116.4,Month-to-month,0,1,0
+C01009,68,32.62,Month-to-month,2,3,1
+C01010,51,65.47,Two year,3,0,0
+C01011,6,35.9,Month-to-month,1,0,0
+C01012,2,35.02,Two year,0,3,0
+C01013,25,116.78,One year,0,0,0
+C01014,34,77.21,Two year,0,0,0
+C01015,33,45.92,One year,1,2,1
+C01016,51,97.64,Two year,1,3,0
+C01017,13,107.52,One year,0,1,0
+C01018,4,111.76,Month-to-month,0,0,0
+C01019,49,113.3,Month-to-month,1,1,0
+C01020,65,110.56,Month-to-month,0,0,0
+C01021,13,83.89,Month-to-month,2,2,0
+C01022,27,54.25,Two year,1,1,0
+C01023,46,112.56,Month-to-month,1,0,1
+C01024,12,32.25,One year,6,1,0
+C01025,62,36.88,Month-to-month,2,4,0
+C01026,17,63.38,Month-to-month,0,2,0
+C01027,39,48.37,Two year,3,2,0
+C01028,25,81.57,Month-to-month,1,0,0
+C01029,49,110.53,One year,2,1,0
+C01030,15,69.1,Month-to-month,1,1,1
+C01031,8,75.39,Month-to-month,1,2,0
+C01032,37,62.31,Month-to-month,2,1,0
+C01033,63,90.76,One year,0,0,0
+C01034,46,30.07,Month-to-month,6,1,0
+C01035,55,24.86,Two year,0,2,0
+C01036,32,84.13,One year,2,0,0
+C01037,11,73.49,Month-to-month,1,1,1
+C01038,31,60.74,Month-to-month,1,1,0
+C01039,72,53.4,Month-to-month,1,1,0
+C01040,57,25.18,One year,2,1,0
+C01041,51,88.06,Month-to-month,3,0,0
+C01042,22,62.15,Month-to-month,2,1,1
+C01043,44,64.53,Month-to-month,0,0,0
+C01044,45,109.34,Month-to-month,2,0,0
+C01045,48,93.75,One year,1,2,0
+C01046,65,41.94,Month-to-month,5,2,0
+C01047,50,85.72,Month-to-month,2,0,0
+C01048,16,33.23,Month-to-month,1,0,0
+C01049,16,39.41,One year,4,0,0
+C01050,45,91.41,One year,2,1,0
+C01051,63,32.59,Month-to-month,0,0,0
+C01052,69,48.02,Month-to-month,2,1,0
+C01053,44,109.81,One year,1,2,0
+C01054,39,93.83,Month-to-month,2,1,0
+C01055,59,112.95,One year,2,1,0
+C01056,71,108.18,Month-to-month,1,3,0
+C01057,3,51.26,Month-to-month,3,1,1
+C01058,23,83.24,Month-to-month,0,1,1
+C01059,25,57.87,Month-to-month,2,2,1
+C01060,41,89.71,One year,3,0,0
+C01061,22,54.85,Month-to-month,0,0,0
+C01062,23,20.13,Month-to-month,3,0,1
+C01063,2,29.39,Month-to-month,0,1,0
+C01064,1,97.1,Month-to-month,1,1,0
+C01065,33,28.4,One year,4,1,0
+C01066,72,79.94,One year,2,0,0
+C01067,22,105.78,Two year,3,1,0
+C01068,18,94.11,Month-to-month,3,1,1
+C01069,20,61.34,Month-to-month,1,0,0
+C01070,71,40.86,Month-to-month,1,1,0
+C01071,48,112.25,Two year,1,0,0
+C01072,48,76.64,Month-to-month,4,1,1
+C01073,14,60.54,Month-to-month,1,0,1
+C01074,66,114.21,One year,1,1,0
+C01075,15,41.5,Month-to-month,2,3,1
+C01076,70,64.23,Month-to-month,0,0,0
+C01077,69,30.86,Month-to-month,2,0,0
+C01078,41,32.49,One year,1,1,0
+C01079,63,59.86,One year,1,0,0
+C01080,72,89.97,Month-to-month,2,2,0
+C01081,42,53.89,One year,1,0,0
+C01082,56,88.96,Month-to-month,4,1,0
+C01083,43,100.52,Month-to-month,1,1,0
+C01084,38,107.76,Two year,2,2,0
+C01085,25,24.47,One year,1,1,0
+C01086,48,97.37,Two year,3,0,0
+C01087,20,34.71,One year,0,0,0
+C01088,14,89.83,Month-to-month,1,1,1
+C01089,20,57.17,Month-to-month,1,2,1
+C01090,1,90.78,Month-to-month,6,0,1
+C01091,68,41.38,Month-to-month,2,1,0
+C01092,19,84.5,Month-to-month,2,0,0
+C01093,58,32.55,Month-to-month,0,2,1
+C01094,32,36.97,Month-to-month,0,0,0
+C01095,25,81.45,Two year,1,0,0
+C01096,17,53.68,Month-to-month,2,0,0
+C01097,60,90.38,Month-to-month,5,0,0
+C01098,38,88.52,One year,3,0,0
+C01099,33,82.16,One year,2,0,0
+C01100,48,93.05,Month-to-month,3,0,0
+C01101,58,99.39,One year,2,2,1
+C01102,48,111.14,One year,4,0,0
+C01103,34,28.05,Two year,1,1,0
+C01104,65,77.15,Month-to-month,1,1,0
+C01105,65,94.88,Month-to-month,1,1,1
+C01106,70,41.69,One year,2,1,0
+C01107,7,46.36,Month-to-month,1,2,1
+C01108,65,46.7,One year,1,1,0
+C01109,14,77.23,One year,3,1,1
+C01110,45,56.62,One year,1,2,0
+C01111,48,86.61,Two year,4,3,1
+C01112,15,81.02,One year,3,1,1
+C01113,1,85.71,Two year,0,1,0
+C01114,68,45.23,One year,3,2,0
+C01115,65,96.74,Month-to-month,0,0,0
+C01116,13,86.4,One year,1,0,0
+C01117,44,33.06,One year,0,1,0
+C01118,11,40.02,Two year,1,2,0
+C01119,41,50.1,Month-to-month,2,2,0
+C01120,23,113.6,Month-to-month,1,1,1
+C01121,55,52.63,Two year,0,0,0
+C01122,42,21.99,Month-to-month,2,0,0
+C01123,36,34.16,One year,2,2,0
+C01124,50,23.22,Month-to-month,2,2,0
+C01125,35,60.28,Month-to-month,0,0,0
+C01126,1,99.72,Month-to-month,2,0,1
+C01127,43,65.04,Two year,2,0,0
+C01128,57,103.9,Month-to-month,5,2,0
+C01129,36,24.75,One year,2,1,0
+C01130,13,66.97,One year,3,0,0
+C01131,1,98.71,One year,1,0,0
+C01132,22,87.47,Month-to-month,1,0,0
+C01133,56,105.28,Month-to-month,4,0,0
+C01134,24,47.38,Two year,2,0,0
+C01135,69,70.09,Month-to-month,2,0,0
+C01136,24,87.69,Month-to-month,2,1,1
+C01137,31,36.85,Two year,2,0,0
+C01138,55,101.58,Month-to-month,3,1,1
+C01139,45,51.15,Month-to-month,4,1,0
+C01140,3,29.33,Two year,3,1,1
+C01141,6,96.57,Month-to-month,0,0,1
+C01142,15,90.5,Month-to-month,2,1,0
+C01143,63,108.37,Month-to-month,2,2,1
+C01144,2,109.21,One year,3,1,0
+C01145,6,47.85,Two year,1,1,0
+C01146,57,84.14,One year,3,0,0
+C01147,45,119.91,Two year,2,1,0
+C01148,71,44.38,Month-to-month,0,0,0
+C01149,16,67.29,One year,1,1,0
+C01150,48,111.02,Month-to-month,4,0,0
+C01151,10,30.31,Two year,1,1,0
+C01152,43,112.82,Two year,0,0,0
+C01153,8,68.82,Month-to-month,0,0,1
+C01154,66,109.3,Two year,0,1,0
+C01155,30,82.14,One year,1,1,0
+C01156,19,87.14,Month-to-month,0,1,0
+C01157,71,97.3,One year,1,0,1
+C01158,5,26.71,Two year,3,2,0
+C01159,58,82.78,Month-to-month,0,0,0
+C01160,37,112.39,Month-to-month,2,1,0
+C01161,50,115.61,Two year,2,0,0
+C01162,19,116.83,Month-to-month,3,1,0
+C01163,64,84.58,Month-to-month,3,1,0
+C01164,33,83.33,One year,2,1,0
+C01165,31,75.25,One year,3,1,0
+C01166,33,80.76,Month-to-month,3,1,0
+C01167,22,81.21,Month-to-month,1,0,1
+C01168,23,24.24,Two year,3,2,0
+C01169,11,28.89,Month-to-month,2,0,0
+C01170,36,81.94,One year,1,0,0
+C01171,35,51.42,Two year,3,1,0
+C01172,28,50.14,Month-to-month,2,0,0
+C01173,71,39.34,Two year,1,0,0
+C01174,9,100.11,One year,6,1,0
+C01175,66,116.43,Two year,1,0,0
+C01176,63,82.78,Month-to-month,3,0,1
+C01177,2,114.54,Month-to-month,2,2,0
+C01178,51,108.39,One year,2,0,0
+C01179,16,41.79,Two year,2,1,0
+C01180,3,35.35,Two year,0,1,0
+C01181,62,41.16,Month-to-month,2,3,0
+C01182,9,29.62,Month-to-month,2,2,1
+C01183,22,78.29,Month-to-month,1,1,0
+C01184,7,48.27,One year,4,2,1
+C01185,11,111.29,Two year,4,1,1
+C01186,5,81.34,One year,4,0,0
+C01187,61,55.96,Month-to-month,0,2,0
+C01188,5,118.46,Two year,2,1,0
+C01189,55,115.32,Month-to-month,2,1,0
+C01190,12,97.86,Month-to-month,2,4,1
+C01191,66,99.17,One year,2,1,0
+C01192,62,117.73,Month-to-month,1,0,0
+C01193,46,80.05,One year,2,1,0
+C01194,60,108.0,One year,1,2,1
+C01195,22,26.48,Month-to-month,2,1,0
+C01196,57,75.41,Month-to-month,0,1,0
+C01197,16,70.25,Month-to-month,1,0,0
+C01198,45,23.77,One year,3,0,0
+C01199,67,28.7,Month-to-month,0,1,0
+C01200,53,22.18,Month-to-month,3,1,0
